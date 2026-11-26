@@ -1,0 +1,6 @@
+{
+  "name": "OPTIVISION PRO",
+  "description": "Logiciel SaaS professionnel de gestion pour magasins d'optique, lunetteries et ateliers de montage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
